@@ -1,0 +1,41 @@
+{% extends "goals/tag_list.html" %}
+{% load i18n %}
+{% load staticfiles %}
+{% load django_bootstrap_breadcrumbs %}
+{% load custom_filters %}
+{% load widget_tweaks %}
+{% block breadcrumbs %}
+    {{ block.super }}
+    {% breadcrumb_for 'download_data' %}
+        <i class="glyphicon glyphicon-plus"></i> {% trans "Downloading data" %}
+    {% endbreadcrumb_for %}
+{% endblock %}
+
+{% block title %}CodeSnug | {% trans 'Download data' %}{% endblock %}
+
+{% block content %}
+    <div class="col-md-12">
+
+        <div class="page-header">
+            <h1>{% trans 'Downloading' %}</h1>
+        </div>
+        {% render_breadcrumbs "breadcrumbs.html" %}
+
+        {% include "messages.html" %}
+
+        <p>{% trans 'Downloading data...' %}</p>
+
+    </div>
+{% endblock %}
+
+{% block footer %}
+    <script src="{% static 'bootflat/js/icheck.min.js' %}"></script>
+    <script type="text/javascript">
+        $(function() {
+            $('.checkbox input').iCheck({
+                checkboxClass: 'icheckbox_flat',
+                increaseArea: '20%'
+            });
+        });
+    </script>
+{% endblock %}

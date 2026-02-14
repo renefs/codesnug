@@ -1,0 +1,2107 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Codesnug 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-11-06 17:32+0100\n"
+"PO-Revision-Date: 2014-11-06 19:42+0100\n"
+"Last-Translator: Rene Fernandez <renefs87@gmail.com>\n"
+"Language-Team: Codesnug <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 1.5.5\n"
+
+#: captcha/fields.py:19
+msgid "Incorrect, please try again."
+msgstr "Incorrecto, inténtalo otra vez."
+
+#: codesnug/views.py:93
+msgid "Message was successfully sent. ¡Thank you!"
+msgstr "El mensaje ha sido enviado correctamente. ¡Gracias!"
+
+#: codesnug/goals/views/views_goals.py:348
+msgid "Goal deleted successfully"
+msgstr "Goal eliminado correctamente"
+
+#: codesnug/goals/views/views_tags.py:85
+msgid "Goal was removed successfully from tag"
+msgstr "El Goal ha sido eliminado correctamente de la etiqueta"
+
+#: codesnug/goals/views/views_tags.py:87
+msgid "Goal can not be removed from tag"
+msgstr "El Goal se ha podido eliminar de la etiqueta"
+
+#: codesnug/goals/views/views_tags.py:121
+msgid "Tag updated successfully"
+msgstr "Etiqueta actualizada correctamente"
+
+#: codesnug/goals/views/views_tags.py:124
+msgid "Tag can not be updated"
+msgstr "La etiqueta no se ha podido actualizar"
+
+#: codesnug/goals/views/views_tags.py:147
+msgid "Tag deleted successfully"
+msgstr "Etiqueta eliminada correctamente"
+
+#: codesnug/goals/views/views_workspaces.py:41
+msgid "Already exists a tag with that name"
+msgstr "Ya existe una etiqueta con ese nombre"
+
+#: codesnug/goals/views/views_workspaces.py:106
+msgid "Goal was removed successfully from workspace"
+msgstr "El Goal se ha eliminado correctamente del espacio de trabajo"
+
+#: codesnug/goals/views/views_workspaces.py:108
+msgid "Goal can not be removed from workspace"
+msgstr "El Goal no se ha podido eliminar el espacio de trabajo"
+
+#: codesnug/goals/views/views_workspaces.py:142
+msgid "Workspace updated successfully"
+msgstr "Espacio de Trabajo actualizado correctamente"
+
+#: codesnug/goals/views/views_workspaces.py:145
+msgid "Workspace can not be updated"
+msgstr "El Espacio de Trabajo no se ha podido actualizar"
+
+#: codesnug/goals/views/views_workspaces.py:168
+msgid "Workspace deleted successfully"
+msgstr "El Espacio de Trabajo se ha eliminado correctamente"
+
+#: codesnug/goals/views/views_workspaces.py:249
+msgid "Workspace added to group successfully"
+msgstr "El Espacio de Trabajo se ha añadido correctamente al grupo"
+
+#: codesnug/goals/views/views_workspaces.py:254
+msgid "A workspace can be added only once to a group"
+msgstr "Un Espacio de Trabajo solamente puede ser añadido una vez a un grupo"
+
+#: codesnug/templates/404.html:8
+msgid "500 - Server Error"
+msgstr "500 - Error del servidor"
+
+#: codesnug/templates/404.html:18
+msgid "500 - Internal Server Error"
+msgstr "500 - Error Interno del Servidor"
+
+#: codesnug/templates/404.html:27
+msgid "Sorry, the requested page was not found on this server."
+msgstr "Lo siento, la página solicitada no se encuentra en este servidor."
+
+#: codesnug/templates/api.html:10
+msgid "The Codesnug API"
+msgstr "La API de Codesnug"
+
+#: codesnug/templates/api.html:14 codesnug/templates/api.html.py:29
+#: codesnug/templates/api.html:39 codesnug/templates/base.html:186
+msgid "Our API"
+msgstr "Nuestra API"
+
+#: codesnug/templates/api.html:17
+msgid "Store and share your code"
+msgstr "Almacena y comparte tu código"
+
+#: codesnug/templates/api.html:40
+msgid ""
+"\n"
+"                        <p>Codesnug dispone de una API REST de consulta para "
+"acceder a los datos de un usuario.</p>\n"
+"\n"
+"                        <p>Formatos de retorno de la API:</p>\n"
+"                        <ol>\n"
+"                            <li>application/json</li>\n"
+"                            <li>text/html</li>\n"
+"                        </ol>\n"
+"                        "
+msgstr ""
+
+#: codesnug/templates/api.html:49
+msgid ""
+"\n"
+"                        <p>Entre las operaciones que permite la API se "
+"encuentran las siguientes operaciones:</p>\n"
+"                        <ol>\n"
+"                            <li><strong>GET /api/goals</strong>: Obtiene la "
+"lista de goals del usuario actual.</li>\n"
+"                            <li><strong>GET /api/goals/{uuid}</strong>: "
+"Obtiene la información del Goal identificado mediante su uuid.</li>\n"
+"                            <li><strong>GET /api/workspaces</strong>: "
+"Obtiene un listado con todos los Espacios de trabajo del usuario actual.</"
+"li>\n"
+"                            <li><strong>GET /api/workspaces/{uuid}</strong>: "
+"Obtiene la información de un Espacio de trabajo identificado por su uuid.</"
+"li>\n"
+"                            <li><strong>GET /api/snippets</strong>: Obtiene "
+"un listado de los snippets del usuario actual.</li>\n"
+"                            <li><strong>GET /api/snippets/{uuid}</strong>: "
+"Obtiene la información de un snippet en concreto dado su uuid.</li>\n"
+"                            <li><strong>GET /api/tags</strong>: Obtiene un "
+"listado de las etiquetas del usuario actual.</li>\n"
+"                            <li><strong>GET /api/tags/{uuid}</strong>: "
+"Obtiene la información de una etiqueta en concreto dado su uuid.</li>\n"
+"                        </ol>\n"
+"                        "
+msgstr ""
+
+#: codesnug/templates/api.html:62
+msgid ""
+"\n"
+"                        <p>Todas las peticiones deben incluir las "
+"credenciales del usuario, que serán cifradas utilizando SSL.</p>\n"
+"                        <p>Ejemplo de petición:</p>\n"
+"                        <pre><code>https://codesnug.com/api/goals -u user:"
+"pass</code></pre>\n"
+"                        <p>Ejemplo de respuesta:</p>\n"
+"                        <pre><code>\n"
+"HTTP 200 OK\n"
+"    Content-Type: application/json\n"
+"    Vary: Accept\n"
+"    Allow: GET, HEAD, OPTIONS\n"
+"\n"
+"\n"
+"{\n"
+"    \"count\": 6,\n"
+"    \"next\": null,\n"
+"    \"previous\": null,\n"
+"    \"results\": [\n"
+"    {\n"
+"        \"title\": \"Goal 1\",\n"
+"        \"description\": \"Maecenas laoreet orci justo, ut sagittis neque "
+"varius eu. Nullam risus sapien, cursus id magna vitae, blandit semper nisi."
+"\",\n"
+"        \"uuid\": \"8b5eb590d0094c529f547ea7f17dcf86\",\n"
+"        \"created_at\": \"2014-07-21T13:18:31.506Z\",\n"
+"        \"is_private\": false,\n"
+"        \"owner\": \"nombre_usuario\",\n"
+"        \"snippets\": [\n"
+"            \"4c46864b9f3c4a89b1aee6bf50f04a5f\",\n"
+"            \"572d5029abb54d1fa225f0c44e9fe44d\"\n"
+"        ],\n"
+"        \"workspaces\": [\n"
+"            \"Workspace 1\",\n"
+"            \"Workspace 2\"\n"
+"        ],\n"
+"        \"tags\": [\n"
+"            \"Tag 1\",\n"
+"            \"Tag 2\"\n"
+"        ]\n"
+"    },\n"
+"...\n"
+"                        </code></pre>\n"
+"                        "
+msgstr ""
+
+#: codesnug/templates/api.html:102
+msgid ""
+"<p>Para hacer pruebas con la información ofrecida por la API, está "
+"disponible una interfaz web para realizar las consultas.</p>"
+msgstr ""
+
+#: codesnug/templates/api.html:103
+msgid "Browsable API"
+msgstr "API Navegable"
+
+#: codesnug/templates/api.html:104
+msgid "<p>Debes estar registrado para acceder a la API navegable.</p>"
+msgstr ""
+
+#: codesnug/templates/base.html:10
+msgid "Home"
+msgstr "Inicio"
+
+#: codesnug/templates/base.html:57
+#: codesnug/templates/rest_framework/base.html:59
+msgid "Codesnug home"
+msgstr "Inicio de Codesnug"
+
+#: codesnug/templates/base.html:74 codesnug/templates/goals/goal_list.html:44
+#: codesnug/templates/goals/tag_details.html:41
+#: codesnug/templates/goals/workspace_details.html:43
+#: codesnug/templates/search/search_root.html:45
+#: codesnug/templates/users/user_profile.html:53
+msgid "Add Goal"
+msgstr "Añadir Goal"
+
+#: codesnug/templates/base.html:74 codesnug/templates/left_sidebar.html:17
+#: codesnug/templates/left_sidebar.html:19
+msgid "Add New Goal"
+msgstr "Añadir Nuevo Goal"
+
+#: codesnug/templates/base.html:78
+#: codesnug/templates/goals/workspace_form.html:14
+#: codesnug/templates/goals/workspace_form.html:23
+#: codesnug/templates/goals/workspace_list.html:33
+#: codesnug/templates/users/user_profile.html:55
+msgid "Add Workspace"
+msgstr "Añadir Espacio de Trabajo"
+
+#: codesnug/templates/base.html:81
+#: codesnug/templates/users/user_profile.html:57
+#: codesnug/templates/users/usergroup_form.html:22
+#: codesnug/templates/users/usergroup_list.html:30
+msgid "Add User Group"
+msgstr "Añadir Grupo de Usuarios"
+
+#: codesnug/templates/base.html:95 codesnug/templates/left_sidebar.html:22
+#: codesnug/templates/left_sidebar.html:24
+msgid "Manage Goals"
+msgstr "Gestionar Goals"
+
+#: codesnug/templates/base.html:99 codesnug/templates/left_sidebar.html:52
+#: codesnug/templates/left_sidebar.html:54
+msgid "Manage Workspaces"
+msgstr "Gestionar Espacios de Trabajo"
+
+#: codesnug/templates/base.html:103 codesnug/templates/left_sidebar.html:77
+#: codesnug/templates/left_sidebar.html:79
+msgid "Manage User Groups"
+msgstr "Gestionar Grupos de Usuarios"
+
+#: codesnug/templates/base.html:107 codesnug/templates/left_sidebar.html:27
+#: codesnug/templates/left_sidebar.html:29
+msgid "Manage Tags"
+msgstr "Gestionar Etiquetas"
+
+#: codesnug/templates/base.html:114
+msgid "Found a bug?"
+msgstr "¿Has encontrado un bug?"
+
+#: codesnug/templates/base.html:116 codesnug/templates/home.html:169
+#: codesnug/templates/registration/login.html:37
+#: codesnug/templates/registration/registration_form.html:14
+#: codesnug/templates/registration/registration_form.html:18
+#: codesnug/templates/registration/registration_form.html:24
+#: codesnug/templates/registration/registration_form.html:39
+msgid "Register"
+msgstr "Registro"
+
+#: codesnug/templates/base.html:122
+msgid "Search for goals..."
+msgstr "Buscar goals..."
+
+#: codesnug/templates/base.html:131
+#: codesnug/templates/rest_framework/base.html:69
+msgid "User Avatar"
+msgstr "Avatar de Usuario"
+
+#: codesnug/templates/base.html:134
+#: codesnug/templates/rest_framework/base.html:72
+msgid "Login"
+msgstr "Acceder"
+
+#: codesnug/templates/base.html:138
+#: codesnug/templates/rest_framework/base.html:76
+#: codesnug/templates/users/user_profile.html:8
+#: codesnug/templates/users/user_profile.html:17
+#: codesnug/templates/users/user_profile.html:24
+msgid "Your Profile"
+msgstr "Tu Perfil"
+
+#: codesnug/templates/base.html:140
+#: codesnug/templates/rest_framework/base.html:78
+msgid "Logout"
+msgstr "Cerrar Sesión"
+
+#: codesnug/templates/base.html:147
+#: codesnug/templates/rest_framework/base.html:85
+msgid "Username:"
+msgstr "Nombre de usuario:"
+
+#: codesnug/templates/base.html:150
+#: codesnug/templates/rest_framework/base.html:88
+msgid "Password:"
+msgstr "Contraseña:"
+
+#: codesnug/templates/base.html:156
+#: codesnug/templates/rest_framework/base.html:94
+msgid "Sign In"
+msgstr "Acceder"
+
+#: codesnug/templates/base.html:178
+msgid "HELP"
+msgstr "AYUDA"
+
+#: codesnug/templates/base.html:188
+msgid "Forums & Feedback"
+msgstr "Foros y Feedback"
+
+#: codesnug/templates/base.html:190 codesnug/templates/contact_us.html:10
+#: codesnug/templates/contact_us.html:14 codesnug/templates/contact_us.html:24
+msgid "Contact us"
+msgstr "Contacta con nosotros"
+
+#: codesnug/templates/base.html:193
+msgid "ABOUT"
+msgstr "ACERCA DE"
+
+#: codesnug/templates/base.html:195 codesnug/templates/the_project.html:10
+#: codesnug/templates/the_project.html:14
+msgid "The Project"
+msgstr "El Proyecto"
+
+#: codesnug/templates/base.html:197 codesnug/templates/home.html:159
+#: codesnug/templates/terms_conditions.html:10
+#: codesnug/templates/terms_conditions.html:14
+#: codesnug/templates/terms_conditions.html:20
+#: codesnug/templates/registration/fields/registration_fields.html:126
+msgid "Terms & Conditions"
+msgstr "Términos y Condiciones"
+
+#: codesnug/templates/base.html:200 codesnug/templates/privacy.html:10
+#: codesnug/templates/privacy.html.py:13
+msgid "Privacy"
+msgstr "Privacidad"
+
+#: codesnug/templates/base.html:203
+msgid "SOCIAL"
+msgstr "SOCIAL"
+
+#: codesnug/templates/base.html:207
+msgid "LANGUAGES"
+msgstr "IDIOMAS"
+
+#: codesnug/templates/base.html:220
+msgid ""
+"Copyright © 2014\n"
+"                    <a href=\"http://renefernandez.com\" title=\"René "
+"Fernández\">René F. Sánchez</a>. All rights\n"
+"                    reserved."
+msgstr ""
+"Copyright © 2014\n"
+"                    <a href=\"http://renefernandez.com\" title=\"René "
+"Fernández\">René F. Sánchez</a>. Todos los derechos\n"
+"                    reservados."
+
+#: codesnug/templates/contact_us.html:37
+#: codesnug/templates/users/user_profile.html:146
+#: codesnug/templates/users/user_profile.html:182
+#: codesnug/templates/users/user_profile.html:216
+msgid "Name"
+msgstr "Nombre"
+
+#: codesnug/templates/contact_us.html:48 codesnug/templates/home.html:107
+#: codesnug/templates/registration/password_reset_form.html:30
+#: codesnug/templates/registration/fields/registration_fields.html:32
+#: codesnug/templates/users/user_profile.html:74
+msgid "Email"
+msgstr "Email"
+
+#: codesnug/templates/contact_us.html:59
+msgid "Message"
+msgstr "Mensaje"
+
+#: codesnug/templates/contact_us.html:70
+msgid "Captcha"
+msgstr "Verificación"
+
+#: codesnug/templates/contact_us.html:81
+msgid "Send message"
+msgstr "Enviar Mensaje"
+
+#: codesnug/templates/contact_us.html:88
+msgid "Hello there!"
+msgstr "Hola holita!"
+
+#: codesnug/templates/contact_us.html:89
+msgid ""
+"Do you have something to tell us? Do you have a suggestion? Did you find a "
+"bug? Say thanks maybe?"
+msgstr ""
+"¿Tienes algo que decirnos? ¿Alguna sugerencia? ¿Has encontrado un bug? "
+"¿Quizás darnos las gracias? :)"
+
+#: codesnug/templates/contact_us.html:90
+msgid "Whatever, you can us this form to stay in touch with us!"
+msgstr ""
+"Sea lo que sea, puedes usar este formulario para ponerte en contacto con "
+"nosotros."
+
+#: codesnug/templates/home.html:9
+msgid ""
+"Codesnug is a service that allow developers to store their code, organize it "
+"and share it with their partners."
+msgstr ""
+"Codesnug es un servicio creado para permitir a los desarrolladores almacenar "
+"su código, orgnaizarlo y compartirlo con sus compañeros."
+
+#: codesnug/templates/home.html:21
+msgid "Feel your code is at home"
+msgstr "Siente tu código como en casa"
+
+#: codesnug/templates/home.html:35
+msgid "About Codesnug"
+msgstr "Acerca de Codesnug"
+
+#: codesnug/templates/home.html:36
+msgid ""
+"<strong>Welcome to Codesnug</strong>. Codesnug is a Final Masters Degree "
+"Project of the Masters Degree in Web Engineering at the University of "
+"Oviedo, developed by <a href=\"http://renefernandez.com\" title=\"René "
+"Fernández\">René Fernández</a>"
+msgstr ""
+"<strong>Bienvenido a Codesnug</strong>. Codesnug es un Trabajo de Fin de "
+"Máster del Máster en Ingeniería Web de la Universidad de Oviedo de <a href="
+"\"http://renefernandez.com\" title=\"René Fernández\">René Fernández</a>"
+
+#: codesnug/templates/home.html:37
+msgid ""
+"Made from a developer for developers. Hope you enjoy It and find It useful."
+msgstr ""
+"Hecho por un desarrollador para desarrolladores. Espero que te guste y lo "
+"encuentres útil."
+
+#: codesnug/templates/home.html:38
+msgid "If you find any bug you can report it by using the"
+msgstr "Si encuentras algún bug, puedes reportarlo usando el"
+
+#: codesnug/templates/home.html:38
+msgid "Contact form"
+msgstr "Formulario de contacto"
+
+#: codesnug/templates/home.html:38
+msgid "contact form"
+msgstr "formulario de contacto"
+
+#: codesnug/templates/home.html:49
+msgid "Store your code"
+msgstr "Almacena tu código"
+
+#: codesnug/templates/home.html:50
+msgid ""
+"<p>Codesnug allows you to store your code and access it later, whenever you "
+"want.</p>"
+msgstr ""
+"<p>Codesnug te permite almacenar tu código y acceder a él más tarde, siempre "
+"que quieras.</p>"
+
+#: codesnug/templates/home.html:59
+msgid "Organize your code"
+msgstr "Organiza tu código"
+
+#: codesnug/templates/home.html:60
+msgid "<p>Code can be organized in Workspaces and classified by Tags.</p>"
+msgstr ""
+"<p>El código puede ser organizado en Espacios de Trabajo y clasificado en "
+"Etiquetas.</p>"
+
+#: codesnug/templates/home.html:69
+msgid "Share your code"
+msgstr "Almacena y comparte tu código"
+
+#: codesnug/templates/home.html:70
+msgid ""
+"<p>Share your code with your friends and partners and manage their access.</"
+"p>"
+msgstr ""
+"<p>Comparte tu código con tus amigos y compañeros y gestiona su acceso.</p>"
+
+#: codesnug/templates/home.html:80
+msgid "Register an account"
+msgstr "Crear una cuenta"
+
+#: codesnug/templates/home.html:84
+#: codesnug/templates/registration/fields/registration_fields.html:8
+msgid "Beta Code"
+msgstr "Código Beta"
+
+#: codesnug/templates/home.html:95
+#: codesnug/templates/registration/fields/login_fields.html:5
+#: codesnug/templates/registration/fields/registration_fields.html:20
+#: codesnug/templates/users/user_profile.html:69
+#: codesnug/templates/users/usergroup_details.html:58 registration/forms.py:35
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: codesnug/templates/home.html:119
+#: codesnug/templates/registration/fields/login_fields.html:17
+msgid "Pasword"
+msgstr "Contraseña"
+
+#: codesnug/templates/home.html:131
+#: codesnug/templates/registration/password_reset_confirm.html:43
+#: codesnug/templates/registration/fields/registration_fields.html:56
+#: registration/forms.py:41
+msgid "Password (again)"
+msgstr "Contraseña (otra vez)"
+
+#: codesnug/templates/home.html:143
+#: codesnug/templates/registration/fields/registration_fields.html:72
+msgid "Date of Birth"
+msgstr "Fecha de Nacimiento"
+
+#: codesnug/templates/home.html:145
+#: codesnug/templates/registration/fields/registration_fields.html:74
+msgid "Format: dd/mm/YYYY."
+msgstr "Formato: dd/mm/aaaa."
+
+#: codesnug/templates/home.html:159
+#: codesnug/templates/registration/fields/registration_fields.html:126
+msgid "I accept the"
+msgstr "Acepto la"
+
+#: codesnug/templates/home.html:159
+#: codesnug/templates/registration/fields/registration_fields.html:126
+msgid "of this site."
+msgstr "de este sitio web."
+
+#: codesnug/templates/left_sidebar.html:13
+#: codesnug/templates/goals/goal_list.html:8
+#: codesnug/templates/goals/goal_list.html:12
+#: codesnug/templates/goals/goal_list.html:21
+#: codesnug/templates/goals/workspace_list.html:56
+#: codesnug/templates/users/user_profile.html:183
+msgid "Goals"
+msgstr "Goals"
+
+#: codesnug/templates/left_sidebar.html:42
+#: codesnug/templates/goals/goal_details.html:140
+#: codesnug/templates/goals/goal_form.html:189
+#: codesnug/templates/goals/goal_list.html:61
+#: codesnug/templates/goals/goal_update_form.html:181
+#: codesnug/templates/goals/tag_details.html:64
+#: codesnug/templates/goals/workspace_details.html:69
+#: codesnug/templates/goals/workspace_list.html:9
+#: codesnug/templates/goals/workspace_list.html:13
+#: codesnug/templates/goals/workspace_list.html:22
+#: codesnug/templates/users/usergroup_list.html:48
+msgid "Workspaces"
+msgstr "Espacios de Trabajo"
+
+#: codesnug/templates/left_sidebar.html:47
+#: codesnug/templates/left_sidebar.html:49
+msgid "Add New Workspace"
+msgstr "Añadir nuevo Espacio de Trabajo"
+
+#: codesnug/templates/left_sidebar.html:67
+msgid "User Groups"
+msgstr "Grupos de Usuarios"
+
+#: codesnug/templates/left_sidebar.html:72
+#: codesnug/templates/left_sidebar.html:74
+msgid "Add New User Group"
+msgstr "Añadir nuevo Grupo de Usuarios"
+
+#: codesnug/templates/left_sidebar.html:86
+msgid "Collapse sidebar"
+msgstr "Cerrar menú"
+
+#: codesnug/templates/left_sidebar.html:99
+msgid ""
+"Goals are groups of snippets that they together do a task. Every Goal can be "
+"tagged."
+msgstr ""
+"Los Goals son grupos de snippets que juntos realizan una tarea. Todos los "
+"Goal pueden ser etiquetados."
+
+#: codesnug/templates/left_sidebar.html:105
+msgid ""
+"Workspaces are a way to organize Goals. Workspaces can be shared with other "
+"users using User Groups."
+msgstr ""
+"Los Espacios de Trabajo son una manera de organizar los Goals. Los Espacios "
+"de Trabajo pueden ser compartidos con otros usuarios mediante Grupos de "
+"Usuarios."
+
+#: codesnug/templates/left_sidebar.html:111
+msgid ""
+"You can organize users in User Groups to let them access to the workspaces "
+"you want."
+msgstr ""
+"Puedes organizar los usuarios en Grupos de Usuarios para darles acceso a los "
+"Espacios de Trabajo que quieras."
+
+#: codesnug/templates/privacy.html:19
+msgid "Data & Privacy Policy"
+msgstr "Política de Privacidad y Datos"
+
+#: codesnug/templates/privacy.html:30
+msgid ""
+"\n"
+"                        <p>Last updated: 22/07/2014</p>\n"
+"\n"
+"                        <h4>Data and Privacy policy</h4>\n"
+"\n"
+"                        <p>Según lo establecido en la Ley Orgánica 15/1999 "
+"de protección de datos de caracter personal\n"
+"                        (LOPD), informamos que mediante la cumplimentación "
+"del formulario de registro en el sitio, sus\n"
+"                        datos pasarán a formar parte de un fichero con "
+"información de usuarios propiedad de \"Codesnug.com\".\n"
+"                            Dicho fichero no será compartido con terceros "
+"bajo ningún concepto.</p>\n"
+"                        <p>La finalidad de dicho fichero es la gestión de "
+"usuarios registrados, envío de noticias y\n"
+"                        recordatorios de contraseñas a la dirección que ha "
+"introducido el usuario.</p>\n"
+"                        <p>Si un usuario no desea recibir más información "
+"deberá pulsar el enlace correspondiente que se\n"
+"                        incluye en todos los emails que se le envían y "
+"desactivar la opción en su cuenta de usuario.</p>\n"
+"                        <p>Codesnug.com garantiza la confidencialidad de "
+"todos los datos aportados y asegura que bajo\n"
+"                        ningún caso serán cedidos a terceros sin el "
+"consentimiento expreso del usuario. Solamente se\n"
+"                        solicitará al usuario los datos mínimos necesarios "
+"para la utilización del servicio y únicamente\n"
+"                        serán utilizados para el fin principal.</p>\n"
+"                        <p>Se garantiza que para el almacenamiento de datos "
+"se han adoptado los niveles de seguridad\n"
+"                        adecuados a dichos datos, establecidos por la "
+"legislación vigente.</p>\n"
+"                        <h4>Política de cookies</h4>\n"
+"                        <p>El acceso a este sitio puede implicar la "
+"utilización de cookies y se notifica correspondiente al\n"
+"                        usuario cuando accede al mismo. Las cookies son "
+"pequeñas cantidades de información que se\n"
+"                        almacenan en el navegador utilizado por cada usuario "
+"para que el servidor recuerde cierta\n"
+"                        información que posteriormente pueda utilizar. Esta "
+"información permite identificarle a usted\n"
+"                        como un usuario concreto y permite guardar sus "
+"preferencias personales, así como información\n"
+"                        técnica como puedan ser visitas o páginas concretas "
+"que visite.</p>\n"
+"                        <p>Aquellos usuarios que no deseen recibir cookies o "
+"quieran ser informados antes de que se\n"
+"                        almacenen en su ordenador, pueden configurar su "
+"navegador a tal efecto.</p>\n"
+"                        <p>La mayor parte de los navegadores de hoy en día "
+"permiten la gestión de las cookies de 3 formas\n"
+"                        diferentes:</p>\n"
+"                        <ul>\n"
+"                            <li>Las cookies no se aceptan nunca.</li>\n"
+"                            <li>El navegador pregunta al usuario si se debe "
+"aceptar cada cookie.</li>\n"
+"                            <li>Las cookies se aceptan siempre.</li>\n"
+"                        </ul>\n"
+"                        <p>El navegador que utilice también puede incluir la "
+"posibilidad de especificar mejor qué cookies\n"
+"                        tienen que ser aceptadas y cuáles no. En concreto, "
+"el usuario puede normalmente aceptar alguna\n"
+"                        de las siguientes opciones: rechazar las cookies de "
+"determinados dominios; rechazar las cookies\n"
+"                        de terceros; aceptar cookies como no persistentes "
+"(se eliminan cuando el navegador se cierra);\n"
+"                        permitir al servidor crear cookies para un dominio "
+"diferente. Además, los\n"
+"                        navegadores pueden también permitir a los usuarios "
+"ver y borrar cookies individualmente.</p>\n"
+"\n"
+"                        <p>* Dispone de más información sobre las Cookies "
+"en: http://es.wikipedia.org/wiki/Cookie</p>\n"
+"\n"
+"                        <h4>Web Beacons</h4>\n"
+"                        <p>Este sitio puede albergar también web beacons "
+"(también conocidos por web bugs). Los web beacons\n"
+"                        suelen ser pequeñas imágenes de un pixel por un "
+"pixel, visibles o invisibles colocados dentro\n"
+"                        del código fuente de las páginas web de un sitio. "
+"Los Web beacons sirven y se utilizan de una\n"
+"                        forma similar a las cookies. Además, los web beacons "
+"suelen utilizarse para medir el tráfico de\n"
+"                        usuarios que visitan una página web y poder sacar un "
+"patrón de los usuarios de un sitio.</p>\n"
+"                        <p>* Dispone de más información sobre los web "
+"beacons en: http://es.wikipedia.org/wiki/Web_bug</p>\n"
+"                        <h4>Terceros</h4>\n"
+"                        <p>En algunos casos, compartimos información sobre "
+"los visitantes del sitio de forma anónima o\n"
+"                        agregada con terceros como puedan ser anunciantes, "
+"patrocinadores o auditores con el único fin\n"
+"                        de mejorar nuestros servicios. Todas estas tareas de "
+"procesamiento serán reguladas según las\n"
+"                        normas legales y se respetarán todos sus derechos en "
+"materia de protección de datos conforme a\n"
+"                        la regulación vigente.</p>\n"
+"                        <p>Este sitio mide el tráfico con diferentes "
+"soluciones que pueden utilizar cookies o web beacons\n"
+"                        para analizar lo que sucede en nuestras páginas. "
+"Actualmente utilizamos las siguientes\n"
+"                        soluciones para la medición del tráfico de este "
+"sitio. Puede ver más información sobre la\n"
+"                        política de privacidad de cada una de las soluciones "
+"utilizadas para tal efecto:</p>\n"
+"                        <ul>\n"
+"                            <li>Google (Analytics): http://www.google.com/"
+"intl/es_ALL/privacypolicy.html</li>\n"
+"                        </ul>\n"
+"                        <p>El sitio también puede albergar publicidad "
+"propia, de afiliados, o de redes publicitarias. Esta\n"
+"                        publicidad se muestra mediante servidores "
+"publicitarios que también utilizan cookies para\n"
+"                        mostrar contenidos publicitarios afines a los "
+"usuarios. Cada uno de estos servidores\n"
+"                        publicitarios dispone de su propia política de "
+"privacidad, que puede ser consultada en sus\n"
+"                        propias páginas web.</p>\n"
+"                    "
+msgstr ""
+
+#: codesnug/templates/terms_conditions.html:31
+msgid ""
+"\n"
+"                        <p>Last updated: 22/07/2014</p>\n"
+"\n"
+"                        <h4>Terms & Conditions</h4>\n"
+"\n"
+"                        <p>Como usuario de \"Codesnug\" debe proceder a la "
+"lectura del siguiente aviso legal. El acceso a\n"
+"                            los servicios proporcionados por el sistema "
+"supone la aceptación expresa de todo lo recogido\n"
+"                            en este texto. En caso de no aceptarlos, el "
+"sitio debe ser abandonado inmediatamente.</p>\n"
+"\n"
+"                        <p>El acceso al sitio web de Codesnug.com implica la "
+"aceptación sin reservas de las presentes\n"
+"                            condiciones generales de uso que el usuario "
+"afirma comprender en su totalidad.</p>\n"
+"\n"
+"                        <p>El usuario se compromete a no utilizar el sitio "
+"web y los servicios que se ofrecen en el\n"
+"                            mismo para la realización de actividades "
+"contrarias a la ley y a respetar en todo momento\n"
+"                            las presentes condiciones generales.</p>\n"
+"\n"
+"                        <h4>Legal Disclaimer</h4>\n"
+"\n"
+"                        <p>Codesnug es un servicio que permite a sus "
+"usuarios almacenar, organizar y acceder a\n"
+"                            fragmentos de código. El autor del código "
+"mantiene todos los derechos de propiedad\n"
+"                            intelectual del mismo, aunque los usuarios que "
+"tengan acceso a él podrían copiarlo\n"
+"                            o compartirlo.</p>\n"
+"                        <h5>Información de contacto</h5>\n"
+"                        <ul>\n"
+"                            <li>Correo electrónico: &#105;&#110;&#102;&#111;"
+"&#064;&#099;&#111;&#100;&#101;&#115;&#110;&#117;&#103;&#046;&#099;&#111;"
+"&#109;</li>\n"
+"                        </ul>\n"
+"                        <h4>Licencia de contenidos y propiedad intelectual</"
+"h4>\n"
+"\n"
+"                        <p>Salvo que se indique expresamente lo contrario, "
+"todo el contenido (código fuente, javascript,\n"
+"                            hojas de estilos, etc.) del sitio está sujeto a "
+"una licencia GNU GPLv3 (http://\n"
+"                            www.gnu.org/licenses/gpl.txt).</p>\n"
+"\n"
+"                        <p>Se excluyen de este término los paquetes y "
+"librerías de terceros, que pueden disponer de sus\n"
+"                            propias licencias.</p>\n"
+"                        <p>También se excluyen los distintivos, nombre y "
+"marcas comerciales del sitio web, siendo estos\n"
+"                        propiedad únicamente de sus propios dueños.</p>\n"
+"                        <p>Toda la información publicada en el sitio por los "
+"usuarios pertenece sólo y únicamente\n"
+"                        a los propios usuarios y no está permitido su uso "
+"por terceras partes para cualquier fin ajeno\n"
+"                        a este sitio web bajo ningún pretexto y sin "
+"consentimiento del usuario.</p>\n"
+"                        <h4>Responsabilidad de los enlaces de los usuarios</"
+"h4>\n"
+"                        <p>Según lo establecido en los artículos 16 y 17 de "
+"la Ley 34/2002 (LSSICE), la empresa\n"
+"                            no se hace responsable de la licitud ni la "
+"información almacenada por los usuarios,\n"
+"                            siendo estos los únicos responsables de su "
+"información, de los enlaces que hayan\n"
+"                            añadido y los terceros de quienes provengan "
+"estos enlaces.</p>\n"
+"                        <p>En ningún caso la existencia de un enlace a "
+"terceros implica la existencia de una relación\n"
+"                            con Codesnug.com ni su conocimiento, aceptación "
+"y aprobación.</p>\n"
+"                        <p>En el caso de que un órgano competente declare "
+"como ilícita cierta información contenida\n"
+"                            en este sitio, ordenando su retirada o "
+"solicitando información sobre el usuario autor\n"
+"                            de la misma, se le proporcionarán dichos datos "
+"según lo establecido en el artículo 36\n"
+"                            de la ley 34/2002.</p>\n"
+"                        <p>Codesnug.com y todo su contenido está sujeto a la "
+"legislación española vigente.</p>\n"
+"                        "
+msgstr ""
+
+#: codesnug/templates/the_project.html:20
+msgid "About the project"
+msgstr "Acerca del proyecto"
+
+#: codesnug/templates/the_project.html:30
+msgid "Some words about this project"
+msgstr "Algunas palabras sobre este proyecto"
+
+#: codesnug/templates/the_project.html:31
+msgid ""
+"\n"
+"                        <p>My name is René F. Sánchez and Codesnug is my "
+"final Master's Degree Project. I studied the\n"
+"                            Master's Degree in Web Engineering at the "
+"University of Oviedo in Spain and I thought (and still think)\n"
+"                            that a project like this could be very useful "
+"and interesting.</p>\n"
+"                        <p>As a programmer, I have lots and lots of snippets "
+"and sometimes is hard to find a place to store\n"
+"                            and organize them. I wanted the possibility of "
+"access them both online and offline, so\n"
+"                            developing a service with an online database and "
+"a web service was not a bad solution.</p>\n"
+"                        <p>Many other services are focused on sharing, and "
+"it is hard to find your code on them.\n"
+"                            In Codesnug we are focused on the storage but\n"
+"                        also on sharing the snippets with small groups of "
+"people to collaborate.</p>\n"
+"                        <p>Another point of Codesnug is that you can export "
+"all your code whenever you want.\n"
+"                            We don't want to tie you to this platform and "
+"we'll make you things easy.</p>\n"
+"                        "
+msgstr ""
+
+#: codesnug/templates/cookielaw/banner.html:7
+#: cookielaw/templates/cookielaw/banner.html:5
+msgid "COOKIE_INFO_HEADER"
+msgstr ""
+
+#: codesnug/templates/cookielaw/banner.html:9
+#: cookielaw/templates/cookielaw/banner.html:7
+msgid "COOKIE_INFO_OK"
+msgstr ""
+
+#: codesnug/templates/cookielaw/banner.html:10
+#: cookielaw/templates/cookielaw/banner.html:8
+msgid "COOKIE_INFO_PARA"
+msgstr ""
+
+#: codesnug/templates/goals/content_goal.html:28
+#: codesnug/templates/goals/goal_details.html:81
+msgid "Download Snippet"
+msgstr "Descargar Snippet"
+
+#: codesnug/templates/goals/content_goal.html:74
+#: codesnug/templates/goals/goal_details.html:129
+msgid "Goal Information"
+msgstr "Información del Goal"
+
+#: codesnug/templates/goals/content_goal.html:76
+#: codesnug/templates/goals/goal_details.html:131
+msgid "Privacy:"
+msgstr "Privacidad:"
+
+#: codesnug/templates/goals/content_goal.html:76
+#: codesnug/templates/goals/goal_details.html:131
+#: codesnug/templates/goals/goal_list.html:68
+#: codesnug/templates/goals/tag_details.html:71
+#: codesnug/templates/goals/workspace_details.html:79
+msgid "Private"
+msgstr "Privado"
+
+#: codesnug/templates/goals/content_goal.html:76
+#: codesnug/templates/goals/goal_details.html:131
+#: codesnug/templates/goals/goal_list.html:68
+#: codesnug/templates/goals/tag_details.html:71
+#: codesnug/templates/goals/workspace_details.html:79
+msgid "Public"
+msgstr "Público"
+
+#: codesnug/templates/goals/content_goal.html:77
+#: codesnug/templates/goals/goal_details.html:132
+msgid "Number of snippets:"
+msgstr "Número de snippets:"
+
+#: codesnug/templates/goals/content_goal.html:78
+#: codesnug/templates/goals/goal_details.html:133
+msgid "Author:"
+msgstr "Autor:"
+
+#: codesnug/templates/goals/content_goal.html:79
+#: codesnug/templates/goals/goal_details.html:134
+msgid "Creation date:"
+msgstr "Fecha de creación:"
+
+#: codesnug/templates/goals/content_goal.html:84
+#: codesnug/templates/goals/goal_details.html:185
+#: codesnug/templates/goals/snippet_details.html:181
+#: codesnug/templates/users/user_profile.html:133
+msgid "Download"
+msgstr "Descargar"
+
+#: codesnug/templates/goals/content_goal.html:88
+#: codesnug/templates/goals/goal_details.html:189
+msgid "Download Goal"
+msgstr "Descargar Goal"
+
+#: codesnug/templates/goals/download_data.html:10
+msgid "Downloading data"
+msgstr "Descargando datos"
+
+#: codesnug/templates/goals/download_data.html:14
+#: codesnug/templates/users/user_profile.html:40
+msgid "Download data"
+msgstr "Descargar datos"
+
+#: codesnug/templates/goals/download_data.html:20
+msgid "Downloading"
+msgstr "Descargando"
+
+#: codesnug/templates/goals/download_data.html:26
+msgid "Downloading data..."
+msgstr "Descargando datos..."
+
+#: codesnug/templates/goals/goal_details.html:16
+msgid "Goal "
+msgstr "Goal"
+
+#: codesnug/templates/goals/goal_details.html:36
+#: codesnug/templates/goals/snippet_details.html:36
+#: codesnug/templates/goals/tag_details.html:36
+#: codesnug/templates/goals/workspace_details.html:37
+#: codesnug/templates/users/usergroup_details.html:33
+msgid "Back"
+msgstr "Volver"
+
+#: codesnug/templates/goals/goal_details.html:42
+#: codesnug/templates/goals/goal_update_form.html:19
+#: codesnug/templates/goals/goal_update_form.html:28
+#: codesnug/templates/goals/tag_details.html:44
+#: codesnug/templates/goals/tag_update_form.html:10
+#: codesnug/templates/goals/tag_update_form.html:14
+#: codesnug/templates/goals/tag_update_form.html:23
+#: codesnug/templates/goals/workspace_details.html:47
+#: codesnug/templates/goals/workspace_update_form.html:10
+#: codesnug/templates/goals/workspace_update_form.html:14
+#: codesnug/templates/goals/workspace_update_form.html:23
+#: codesnug/templates/users/user_profile.html:77
+#: codesnug/templates/users/user_profile.html:83
+#: codesnug/templates/users/user_profile.html:90
+#: codesnug/templates/users/user_profile.html:97
+#: codesnug/templates/users/user_profile.html:104
+#: codesnug/templates/users/usergroup_details.html:38
+#: codesnug/templates/users/usergroup_update_form.html:10
+msgid "Edit"
+msgstr "Editar"
+
+#: codesnug/templates/goals/goal_details.html:46
+#: codesnug/templates/goals/workspace_details.html:50
+#: codesnug/templates/users/usergroup_details.html:41
+msgid "Remove"
+msgstr "Borrar"
+
+#: codesnug/templates/goals/goal_details.html:75
+msgid "View revisions"
+msgstr "Ver revisiones"
+
+#: codesnug/templates/goals/goal_details.html:106
+#: codesnug/templates/goals/goal_list.html:94
+#: codesnug/templates/goals/tag_details.html:96
+#: codesnug/templates/goals/workspace_details.html:109
+msgid "Removing Goal"
+msgstr "Borrando Goal"
+
+#: codesnug/templates/goals/goal_details.html:109
+#, python-format
+msgid ""
+"Are you sure you want to remove the goal \"<strong>%(object.title)s</strong>"
+"\"?"
+msgstr ""
+"¿Estás seguro de que quieres borrar el Goal \"<strong>%(object.title)s</"
+"strong>\"?"
+
+#: codesnug/templates/goals/goal_details.html:110
+#: codesnug/templates/goals/goal_list.html:98
+#: codesnug/templates/goals/workspace_details.html:113
+#: codesnug/templates/goals/workspace_details.html:149
+#: codesnug/templates/goals/workspace_list.html:86
+#: codesnug/templates/users/usergroup_details.html:199
+#: codesnug/templates/users/usergroup_list.html:79
+msgid "All its contents will be removed too."
+msgstr "Todos sus contenidos también serán borrados."
+
+#: codesnug/templates/goals/goal_details.html:116
+#: codesnug/templates/goals/goal_list.html:104
+#: codesnug/templates/goals/snippet_details.html:133
+#: codesnug/templates/goals/snippet_details.html:167
+#: codesnug/templates/goals/tag_details.html:106
+#: codesnug/templates/goals/tag_details.html:139
+#: codesnug/templates/goals/workspace_details.html:119
+#: codesnug/templates/goals/workspace_details.html:155
+#: codesnug/templates/goals/workspace_list.html:92
+#: codesnug/templates/users/usergroup_details.html:155
+#: codesnug/templates/users/usergroup_details.html:180
+#: codesnug/templates/users/usergroup_details.html:205
+#: codesnug/templates/users/usergroup_list.html:85
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: codesnug/templates/goals/goal_details.html:117
+#: codesnug/templates/goals/goal_list.html:105
+#: codesnug/templates/goals/snippet_details.html:168
+#: codesnug/templates/goals/tag_details.html:107
+#: codesnug/templates/goals/tag_details.html:140
+#: codesnug/templates/goals/workspace_details.html:120
+#: codesnug/templates/goals/workspace_details.html:156
+#: codesnug/templates/goals/workspace_list.html:93
+#: codesnug/templates/users/usergroup_details.html:156
+#: codesnug/templates/users/usergroup_details.html:181
+#: codesnug/templates/users/usergroup_details.html:206
+#: codesnug/templates/users/usergroup_list.html:86
+msgid "Yes, remove it"
+msgstr "Sí, bórralo"
+
+#: codesnug/templates/goals/goal_details.html:155
+msgid "This goal isn't in any workspace."
+msgstr "Este Goal no se encuentra en ningún Espacio de Trabajo."
+
+#: codesnug/templates/goals/goal_details.html:162
+#: codesnug/templates/goals/goal_form.html:226
+#: codesnug/templates/goals/goal_update_form.html:218
+#: codesnug/templates/goals/tag_list.html:8
+#: codesnug/templates/goals/tag_list.html:12
+#: codesnug/templates/goals/tag_list.html:21
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: codesnug/templates/goals/goal_details.html:177
+msgid "This goal doensn't have any tags."
+msgstr "Este Goal no tiene ninguna etiqueta."
+
+#: codesnug/templates/goals/goal_form.html:15
+#: codesnug/templates/goals/tag_form.html:10
+#: codesnug/templates/goals/workspace_form.html:10
+#: codesnug/templates/users/usergroup_form.html:10
+msgid "Add New"
+msgstr "Añadir Nuevo"
+
+#: codesnug/templates/goals/goal_form.html:19
+msgid "Add new goal"
+msgstr "Añadir nuevo Goal"
+
+#: codesnug/templates/goals/goal_form.html:28
+msgid "Add new Goal"
+msgstr "Añadir nuevo Goal"
+
+#: codesnug/templates/goals/goal_form.html:41
+#: codesnug/templates/goals/goal_update_form.html:40
+msgid "Goal Title"
+msgstr "Título del Goal"
+
+#: codesnug/templates/goals/goal_form.html:53
+#: codesnug/templates/goals/goal_list.html:59
+#: codesnug/templates/goals/goal_update_form.html:52
+#: codesnug/templates/goals/tag_details.html:62
+#: codesnug/templates/goals/workspace_details.html:67
+#: codesnug/templates/goals/workspace_form.html:42
+#: codesnug/templates/goals/workspace_list.html:55
+#: codesnug/templates/goals/workspace_list.html:118
+#: codesnug/templates/goals/workspace_update_form.html:42
+#: codesnug/templates/search/search_root.html:64
+#: codesnug/templates/users/user_profile.html:147
+#: codesnug/templates/users/usergroup_form.html:41
+#: codesnug/templates/users/usergroup_list.html:46
+#: codesnug/templates/users/usergroup_update_form.html:41
+msgid "Description"
+msgstr "Descripción"
+
+#: codesnug/templates/goals/goal_form.html:81
+#: codesnug/templates/goals/goal_update_form.html:79
+#: codesnug/templates/goals/goal_update_form.html:128
+msgid "Make font smaller"
+msgstr "Disminuir tamaño de letra"
+
+#: codesnug/templates/goals/goal_form.html:82
+#: codesnug/templates/goals/goal_update_form.html:80
+#: codesnug/templates/goals/goal_update_form.html:129
+msgid "Make font bigger"
+msgstr "Aumentar tamaño de letra"
+
+#: codesnug/templates/goals/goal_form.html:168
+#: codesnug/templates/goals/goal_update_form.html:160
+msgid "Remove this snippet"
+msgstr "Borrar este Snippet"
+
+#: codesnug/templates/goals/goal_form.html:178
+#: codesnug/templates/goals/goal_update_form.html:170
+msgid "Add another snippet"
+msgstr "Añadir otro Snippet"
+
+#: codesnug/templates/goals/goal_form.html:203
+#: codesnug/templates/goals/goal_update_form.html:195
+msgid "+ Add new Workspace"
+msgstr "+ Añadir nuevo Espacio de Trabajo"
+
+#: codesnug/templates/goals/goal_form.html:213
+msgid "Add new Workspace"
+msgstr "Añadir nuevo Espacio de Trabajo"
+
+#: codesnug/templates/goals/goal_form.html:240
+#: codesnug/templates/goals/goal_update_form.html:232
+msgid "+ Add new Tag"
+msgstr "+ Añadir nueva Etiqueta"
+
+#: codesnug/templates/goals/goal_form.html:250
+msgid "Add new Tag"
+msgstr "Añadir nueva Etiqueta"
+
+#: codesnug/templates/goals/goal_form.html:266
+msgid "Keep it private."
+msgstr "Mantenerlo privado."
+
+#: codesnug/templates/goals/goal_form.html:277
+msgid "Create Goal"
+msgstr "Crear Goal"
+
+#: codesnug/templates/goals/goal_list.html:37
+#: codesnug/templates/search/search_root.html:38
+msgid "Search"
+msgstr "Buscar"
+
+#: codesnug/templates/goals/goal_list.html:58
+#: codesnug/templates/goals/tag_details.html:61
+#: codesnug/templates/goals/workspace_details.html:66
+#: codesnug/templates/search/search_root.html:63
+msgid "Goal name"
+msgstr "Nombre del Goal"
+
+#: codesnug/templates/goals/goal_list.html:60
+#: codesnug/templates/goals/tag_details.html:63
+#: codesnug/templates/goals/workspace_details.html:68
+#: codesnug/templates/search/search_root.html:66
+#: codesnug/templates/users/user_profile.html:148
+msgid "Snippets"
+msgstr "Snippets"
+
+#: codesnug/templates/goals/goal_list.html:71
+#: codesnug/templates/goals/tag_details.html:74
+#: codesnug/templates/goals/workspace_details.html:82
+msgid "Tags:"
+msgstr "Etiquetas:"
+
+#: codesnug/templates/goals/goal_list.html:79
+#: codesnug/templates/goals/tag_details.html:82
+#: codesnug/templates/goals/workspace_details.html:91
+msgid "Remove Goal"
+msgstr "Borrar Goal"
+
+#: codesnug/templates/goals/goal_list.html:97
+#: codesnug/templates/goals/workspace_details.html:112
+msgid "Are you sure you want to remove the Goal"
+msgstr "¿Estás seguro de que quieres borrar el Goal "
+
+#: codesnug/templates/goals/goal_list.html:117
+#: codesnug/templates/goals/tag_details.html:119
+msgid "You don't have any goals yet."
+msgstr "Todavía no tienes ningún Goal."
+
+#: codesnug/templates/goals/goal_update_form.html:15
+msgid "Edit Goal"
+msgstr "Editar Goal"
+
+#: codesnug/templates/goals/goal_update_form.html:202
+msgid "Workspace title"
+msgstr "Título del Espacio de Trabajo"
+
+#: codesnug/templates/goals/goal_update_form.html:205
+msgid "Add new workspace"
+msgstr "Añadir nuevo Espacio de Trabajo"
+
+#: codesnug/templates/goals/goal_update_form.html:239
+msgid "Tag title"
+msgstr "Nombre de la Etiqueta"
+
+#: codesnug/templates/goals/goal_update_form.html:242
+#: codesnug/templates/goals/tag_form.html:14
+#: codesnug/templates/goals/tag_form.html:23
+msgid "Add new tag"
+msgstr "Añadir nueva Etiqueta"
+
+#: codesnug/templates/goals/goal_update_form.html:269
+msgid "Update Goal"
+msgstr "Actualizar Goal"
+
+#: codesnug/templates/goals/snippet_details.html:9
+msgid "Snippet revisions:"
+msgstr "Revisiones del Snippet:"
+
+#: codesnug/templates/goals/snippet_details.html:16
+msgid "Snippet"
+msgstr "Snippet"
+
+#: codesnug/templates/goals/snippet_details.html:44
+msgid "Remove snippet"
+msgstr "Borrar snippet"
+
+#: codesnug/templates/goals/snippet_details.html:57
+#, python-format
+msgid "Published on %(object.created_at)s by %(object.author.username)s"
+msgstr "Publicado el %(object.created_at)s por %(object.author.username)s"
+
+#: codesnug/templates/goals/snippet_details.html:124
+msgid "Restoring version"
+msgstr "Restaurando versión"
+
+#: codesnug/templates/goals/snippet_details.html:127
+#, python-format
+msgid ""
+"Are you sure you want to restore the snippet with \"<strong>Version "
+"%(version.version_number)s</strong>\"?"
+msgstr ""
+"¿Estás seguro de que quieres restaurar el snippet a la \"<strong>Versión "
+"%(version.version_number)s</strong>\"?"
+
+#: codesnug/templates/goals/snippet_details.html:134
+msgid "Yes, restore it"
+msgstr "Sí, restáuralo"
+
+#: codesnug/templates/goals/snippet_details.html:147
+msgid "This snippet doesn't have versions yet."
+msgstr "Este Snippet todavía no tiene versiones."
+
+#: codesnug/templates/goals/snippet_details.html:158
+msgid "Removing Snippet"
+msgstr "Borrando Snippet"
+
+#: codesnug/templates/goals/snippet_details.html:161
+#, python-format
+msgid ""
+"Are you sure you want to remove the snippet \"<strong>%(snippet.title)s</"
+"strong>\"?"
+msgstr ""
+"¿Estás seguro de que quieres borrar el snippet \"<strong>%(snippet.title)s</"
+"strong>\"?"
+
+#: codesnug/templates/goals/tag_details.html:16
+msgid "Tag "
+msgstr "Etiqueta"
+
+#: codesnug/templates/goals/tag_details.html:44
+msgid "Edit Tag"
+msgstr "Editar Etiqueta"
+
+#: codesnug/templates/goals/tag_details.html:47
+msgid "Delete"
+msgstr "Borrar"
+
+#: codesnug/templates/goals/tag_details.html:99
+#, python-format
+msgid ""
+"Are you sure you want to remove the goal \"<strong>%(goal.title)s</strong>\"?"
+msgstr ""
+"¿Estás seguro de que quieres borrar el Goal \"<strong>%(goal.title)s</strong>"
+"\"?"
+
+#: codesnug/templates/goals/tag_details.html:100
+msgid "All its code files will be removed too."
+msgstr "Todos sus Snippets también serán borrados."
+
+#: codesnug/templates/goals/tag_details.html:130
+msgid "Removing Tag"
+msgstr "Borrando Etiqueta"
+
+#: codesnug/templates/goals/tag_details.html:133
+msgid "Are you sure you want to remove the tag"
+msgstr "¿Estás seguro de que quieres borrar la etiqueta"
+
+#: codesnug/templates/goals/tag_form.html:31
+#: codesnug/templates/goals/tag_update_form.html:31
+#: codesnug/templates/goals/workspace_form.html:31
+#: codesnug/templates/goals/workspace_update_form.html:31
+msgid "Workspace Title"
+msgstr "Título del Espacio de Trabajo"
+
+#: codesnug/templates/goals/tag_form.html:43
+msgid "Create Tag"
+msgstr "Crear Etiqueta"
+
+#: codesnug/templates/goals/tag_list.html:31
+#: codesnug/templates/users/user_profile.html:58
+msgid "Add Tag"
+msgstr "Añadir Etiqueta"
+
+#: codesnug/templates/goals/tag_list.html:57
+msgid "You don't have any tags yet."
+msgstr "Todavía no tienes ninguna Etiqueta."
+
+#: codesnug/templates/goals/tag_update_form.html:43
+msgid "Update Tag"
+msgstr "Actualizar Etiqueta"
+
+#: codesnug/templates/goals/workspace_details.html:16
+msgid "Workspace"
+msgstr "Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_details.html:133
+msgid "This workspace doesn't have any goals yet."
+msgstr "Este Espacio de Trabajo todavía no tiene ningún Goal."
+
+#: codesnug/templates/goals/workspace_details.html:145
+#: codesnug/templates/goals/workspace_list.html:82
+msgid "Removing Workspace"
+msgstr "Borrando Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_details.html:148
+msgid "Are you sure you want to remove the Workspace"
+msgstr "¿Estás seguro de que quieres borrar el Espacio de Trabajo "
+
+#: codesnug/templates/goals/workspace_form.html:54
+msgid "Create Workspace"
+msgstr "Crear Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:41
+msgid "My Workspaces"
+msgstr "Mis Espacios de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:42
+msgid "Other's Workspaces"
+msgstr "Espacios de Trabajo de Otros"
+
+#: codesnug/templates/goals/workspace_list.html:54
+#: codesnug/templates/goals/workspace_list.html:117
+#: codesnug/templates/users/usergroup_details.html:95
+msgid "Workspace Name"
+msgstr "Nombre del Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:68
+msgid "Delete Workspace"
+msgstr "Borrar Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:85
+msgid "Are you sure you want to remove the workspace"
+msgstr "¿Estás seguro de que quieres borrar el Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:105
+#: codesnug/templates/users/user_profile.html:166
+#: codesnug/templates/users/user_profile.html:200
+msgid "You don't have any workspaces yet."
+msgstr "Todavía no tienes ningún Espacio de Trabajo"
+
+#: codesnug/templates/goals/workspace_list.html:119
+#: codesnug/templates/users/usergroup_details.html:96
+msgid "Permissions"
+msgstr "Permisos"
+
+#: codesnug/templates/goals/workspace_list.html:120
+msgid "Owner"
+msgstr "Propietario"
+
+#: codesnug/templates/goals/workspace_list.html:140
+msgid "You don't have access to other users workspaces yet."
+msgstr "Todavía no tienes acceso al Espacio de Trabajo de nadie."
+
+#: codesnug/templates/goals/workspace_update_form.html:54
+msgid "Update Workspace"
+msgstr "Actualizar Espacio de Trabajo"
+
+#: codesnug/templates/registration/activate.html:11
+#: codesnug/templates/registration/activate.html:15
+#: codesnug/templates/registration/activate.html:22
+#: codesnug/templates/registration/activate.html:29
+msgid "Account activation failed"
+msgstr "La activación de la cuenta ha fallado"
+
+#: codesnug/templates/registration/activation_complete.html:11
+#: codesnug/templates/registration/activation_complete.html:15
+#: codesnug/templates/registration/activation_complete.html:22
+msgid "Account activated"
+msgstr "La cuenta se ha activado"
+
+#: codesnug/templates/registration/activation_complete.html:29
+msgid "Your account is now activated."
+msgstr "Tu cuenta se ha activado."
+
+#: codesnug/templates/registration/activation_complete.html:29
+msgid "You can now"
+msgstr "Ahora puedes"
+
+#: codesnug/templates/registration/activation_complete.html:29
+#: codesnug/templates/registration/login.html:10
+#: codesnug/templates/registration/login.html:14
+#: codesnug/templates/registration/login.html:20
+#: codesnug/templates/registration/login.html:31
+#: codesnug/templates/registration/password_reset_complete.html:29
+msgid "Log in"
+msgstr "Acceder"
+
+#: codesnug/templates/registration/activation_complete.html:29
+msgid "Log in with your username and password"
+msgstr "Acceder con tu nombre de usuario y contraseña"
+
+#: codesnug/templates/registration/activation_email.txt:3
+msgid "Thank you for your registration at"
+msgstr "Gracias por registrarte en"
+
+#: codesnug/templates/registration/activation_email.txt:5
+msgid "To activate  your account you must follow the following link"
+msgstr "Para activar tu cuenta debes seguir el siguiente enlace"
+
+#: codesnug/templates/registration/activation_email.txt:9
+msgid ""
+"If link doens't work, you can copy and paste it into the address bar of your "
+"web browser"
+msgstr ""
+"Si el enlace no funciona, puedes copiarlo y pegarlo en la barra de "
+"direcciones de tu navegador"
+
+#: codesnug/templates/registration/activation_email.txt:11
+#, python-format
+msgid "Link will be available for %(expiration_days)s days."
+msgstr "El enlace será válido durante %(expiration_days)s días."
+
+#: codesnug/templates/registration/activation_email.txt:13
+msgid "Kind regards."
+msgstr "Un cordial saludo."
+
+#: codesnug/templates/registration/activation_email.txt:15
+msgid "The Codesnug team."
+msgstr "El equipo de Codesnug."
+
+#: codesnug/templates/registration/activation_email_subject.txt:1
+msgid "Account activation on"
+msgstr "Activación de cuenta en"
+
+#: codesnug/templates/registration/login.html:36
+msgid "Forgoten password"
+msgstr "Contraseña olvidada"
+
+#: codesnug/templates/registration/login.html:36
+msgid "Reset it"
+msgstr "Resetéala"
+
+#: codesnug/templates/registration/login.html:37
+msgid "Not a member"
+msgstr "No tienes cuenta"
+
+#: codesnug/templates/registration/logout.html:10
+#: codesnug/templates/registration/logout.html:14
+#: codesnug/templates/registration/logout.html:20
+#: codesnug/templates/registration/logout.html:27
+msgid "Logged out"
+msgstr "Has cerrado tu sesión"
+
+#: codesnug/templates/registration/logout.html:27
+msgid "Go to"
+msgstr "Ir a"
+
+#: codesnug/templates/registration/logout.html:27
+msgid "home"
+msgstr "inicio"
+
+#: codesnug/templates/registration/logout.html:27
+msgid "home."
+msgstr "inicio."
+
+#: codesnug/templates/registration/password_reset_complete.html:10
+#: codesnug/templates/registration/password_reset_complete.html:14
+msgid "Password reset complete (4/4)"
+msgstr "Reseteo de contraseña completado (4/4)"
+
+#: codesnug/templates/registration/password_reset_complete.html:20
+msgid "Password Reset 4/4"
+msgstr "Reseteo de Contraseña 4/4"
+
+#: codesnug/templates/registration/password_reset_complete.html:27
+msgid "Password reset successfully"
+msgstr "Reseteo de contraseña correcto"
+
+#: codesnug/templates/registration/password_reset_confirm.html:9
+#: codesnug/templates/registration/password_reset_confirm.html:13
+msgid "Password reset (3/4)"
+msgstr "Reseteo de contraseña (3/4)"
+
+#: codesnug/templates/registration/password_reset_confirm.html:20
+msgid "Password Reset Form (3/4)"
+msgstr "Formulario de Reseteo de Contraseña (3/4)"
+
+#: codesnug/templates/registration/password_reset_confirm.html:31
+#: codesnug/templates/registration/fields/registration_fields.html:44
+#: codesnug/templates/users/user_profile.html:101 registration/forms.py:39
+msgid "Password"
+msgstr "Contraseña"
+
+#: codesnug/templates/registration/password_reset_confirm.html:55
+msgid "Change password"
+msgstr "Cambiar contraseña"
+
+#: codesnug/templates/registration/password_reset_confirm.html:61
+msgid "Password reset failed"
+msgstr "El reseteo de contraseña ha fallado"
+
+#: codesnug/templates/registration/password_reset_done.html:9
+#: codesnug/templates/registration/password_reset_done.html:13
+msgid "Password reset email sent (2/4)"
+msgstr "Enviado email de reseteo de contraseña (2/4)"
+
+#: codesnug/templates/registration/password_reset_done.html:19
+msgid "Password reset email sent"
+msgstr "Enviado email de reseteo de contraseña"
+
+#: codesnug/templates/registration/password_reset_done.html:26
+msgid "Email with password reset instructions has been sent."
+msgstr ""
+"Se ha enviado un email con las instrucciones para resetear la contraseña."
+
+#: codesnug/templates/registration/password_reset_email.html:2
+#, python-format
+msgid "Reset password at %(site_name)s"
+msgstr "Resetear contraseña en %(site_name)s"
+
+#: codesnug/templates/registration/password_reset_form.html:9
+#: codesnug/templates/registration/password_reset_form.html:13
+#: codesnug/templates/registration/password_reset_form.html:19
+msgid "Password Reset 1/4"
+msgstr "Reseteo de Contraseña 1/4"
+
+#: codesnug/templates/registration/password_reset_form.html:42
+msgid "Submit"
+msgstr "Enviar"
+
+#: codesnug/templates/registration/registration_closed.html:9
+#: codesnug/templates/registration/registration_closed.html:13
+msgid "Registration closed"
+msgstr "Registro cerrado"
+
+#: codesnug/templates/registration/registration_closed.html:19
+msgid "Registration Closed"
+msgstr "Recistro Cerrado"
+
+#: codesnug/templates/registration/registration_closed.html:26
+msgid "Registration is currently closed"
+msgstr "En estos momentos el registro de usuarios está cerrado"
+
+#: codesnug/templates/registration/registration_complete.html:10
+#: codesnug/templates/registration/registration_complete.html:14
+msgid "Registration complete"
+msgstr "Registro completado"
+
+#: codesnug/templates/registration/registration_complete.html:20
+msgid "Registration Complete"
+msgstr "Registro Completado"
+
+#: codesnug/templates/registration/registration_complete.html:27
+msgid ""
+"You are now registered and an activation email was sent to your email "
+"address. Click on the link in the email to activate your account"
+msgstr ""
+"Ahora estás registrado y se ha enviado un email a tu dirección de correo "
+"electrónico. Haz clic en el enlace del email para activar tu cuenta"
+
+#: codesnug/templates/registration/registration_form.html:47
+msgid "Welcome to Codesnug"
+msgstr "Bienvenido a Codesnug"
+
+#: codesnug/templates/registration/registration_form.html:48
+msgid ""
+"With Codesnug you can store your code snippets, organize and share them."
+msgstr ""
+"Con Codesnug puedes almacenar tus fragmentos de código, organizarlos y "
+"compartirlos."
+
+#: codesnug/templates/registration/registration_form.html:49
+msgid "More than 30 programming languages are supported."
+msgstr "Actualmente están soportados más de 30 lenguajes de programación."
+
+#: codesnug/templates/registration/registration_form.html:50
+msgid "Your code will be available at any time and can be downloaded."
+msgstr "Tu código estará disponible y podrá ser descargado en todo momento."
+
+#: codesnug/templates/registration/fields/registration_fields.html:6
+msgid "Access to the beta"
+msgstr "Acceso a la beta"
+
+#: codesnug/templates/registration/fields/registration_fields.html:18
+msgid "Access info"
+msgstr "Información de acceso"
+
+#: codesnug/templates/registration/fields/registration_fields.html:69
+msgid "Personal info"
+msgstr "Información personal"
+
+#: codesnug/templates/registration/fields/registration_fields.html:85
+#: codesnug/templates/users/user_profile.html:109
+msgid "Avatar"
+msgstr "Avatar"
+
+#: codesnug/templates/registration/fields/registration_fields.html:87
+msgid "Upload a png, jpg or gif."
+msgstr "Puedes subir una imagen png, jpg o gif."
+
+#: codesnug/templates/registration/fields/registration_fields.html:98
+#: codesnug/templates/users/user_profile.html:80
+msgid "First Name"
+msgstr "Nombre"
+
+#: codesnug/templates/registration/fields/registration_fields.html:110
+#: codesnug/templates/users/user_profile.html:87
+msgid "Last Name"
+msgstr "Apellidos"
+
+#: codesnug/templates/search/search_root.html:9
+#: codesnug/templates/search/search_root.html:13
+#: codesnug/templates/search/search_root.html:22
+msgid "Search Results"
+msgstr "Resultados de búsqueda"
+
+#: codesnug/templates/search/search_root.html:58
+#, python-format
+msgid "Your query \"%(query)s\" has returned \"%(total_count)s\" result/s"
+msgstr "Tu consulta \"%(query)s\" ha devuelto \"%(total_count)s\" resultado/s"
+
+#: codesnug/templates/search/search_root.html:65
+msgid "Author"
+msgstr "Autor:"
+
+#: codesnug/templates/search/search_root.html:85
+msgid "Your search did not return any goals."
+msgstr "Tu búsqueda no coincide con ningún Goal."
+
+#: codesnug/templates/search/search_root.html:89
+msgid ""
+"If you want to search for a goal, enter one or serveral words from it's "
+"title or description"
+msgstr ""
+"Si quieres buscar un Goal, introduce una o varias palabras de su título o de "
+"su descripción."
+
+#: codesnug/templates/users/add_user_to_group_form.html:10
+#: codesnug/templates/users/usergroup_details.html:53
+msgid "Add User"
+msgstr "Añadir Usuario"
+
+#: codesnug/templates/users/add_user_to_group_form.html:19
+msgid "Add user to group"
+msgstr "Añadir usuario al grupo"
+
+#: codesnug/templates/users/add_user_to_group_form.html:27
+msgid "Add User to User Group"
+msgstr "Añadir usuario al Grupo de Usuarios"
+
+#: codesnug/templates/users/add_user_to_group_form.html:35
+msgid "User Name"
+msgstr "Nombre de usuario"
+
+#: codesnug/templates/users/add_user_to_group_form.html:47
+msgid "Add User to Group"
+msgstr "Añadir usuario al Grupo"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:10
+#: codesnug/templates/users/usergroup_details.html:86
+msgid "Asign Workspace"
+msgstr "Asignar Espacio de Trabajo"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:14
+msgid "Asign workspace to group"
+msgstr "Asignar Espacio de Trabajo al grupo"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:22
+msgid "Asign Workspace to User Group"
+msgstr "Asignar Espacio de Trabajo al Grupo de Usuarios"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:30
+msgid "Workspace:"
+msgstr "Espacio de Trabajo:"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:41
+msgid "Permission:"
+msgstr "Permisos:"
+
+#: codesnug/templates/users/add_workspace_to_group_form.html:53
+msgid "Asign Workspace to group"
+msgstr "Asignar Espacio de Trabajo a grupo"
+
+#: codesnug/templates/users/user_profile.html:38
+msgid "Shortcut Actions"
+msgstr "Acciones Rápidas"
+
+#: codesnug/templates/users/user_profile.html:39
+#: codesnug/templates/users/user_profile.html:64
+msgid "Account Details"
+msgstr "Detalles de la Cuenta"
+
+#: codesnug/templates/users/user_profile.html:41
+msgid "Your latest data"
+msgstr "Tus últimos datos"
+
+#: codesnug/templates/users/user_profile.html:49
+msgid "Shortcuts"
+msgstr "Atajos"
+
+#: codesnug/templates/users/user_profile.html:94
+msgid "Birth Date"
+msgstr "Fecha de nacimiento"
+
+#: codesnug/templates/users/user_profile.html:110
+msgid "(jpg, gif or png with a size lower than 500kb)"
+msgstr "(jpg, gif o png con un tamaño inferior a 500kb)"
+
+#: codesnug/templates/users/user_profile.html:117
+msgid "Change avatar"
+msgstr "Cambiar avatar"
+
+#: codesnug/templates/users/user_profile.html:127
+msgid "Download your data"
+msgstr "Descargar tus datos"
+
+#: codesnug/templates/users/user_profile.html:130
+msgid "You can download all your goals from here in JSON format."
+msgstr "Puedes descargar tus datos en formato JSON desde aquí."
+
+#: codesnug/templates/users/user_profile.html:140
+msgid "Your latests Goals"
+msgstr "Tu últimos Goals"
+
+#: codesnug/templates/users/user_profile.html:149
+msgid "Creation date"
+msgstr "Fecha de creación"
+
+#: codesnug/templates/users/user_profile.html:162
+#: codesnug/templates/users/user_profile.html:195
+#: codesnug/templates/users/user_profile.html:229
+msgid "View All"
+msgstr "Ver todos"
+
+#: codesnug/templates/users/user_profile.html:176
+msgid "Your latests Workspaces"
+msgstr "Tu últimos Espacios de Trabajo"
+
+#: codesnug/templates/users/user_profile.html:210
+msgid "Your latests User Groups"
+msgstr "Tus últimos Grupos de Usuarios"
+
+#: codesnug/templates/users/user_profile.html:217
+#: codesnug/templates/users/usergroup_list.html:47
+msgid "Users"
+msgstr "Usuarios"
+
+#: codesnug/templates/users/user_profile.html:234
+#: codesnug/templates/users/usergroup_list.html:98
+msgid "You don't have any user groups yet."
+msgstr "Todavía no tienes ningún Grupo de Usuarios"
+
+#: codesnug/templates/users/user_profile.html:298
+msgid "Fields do nott match."
+msgstr "Los campos no coinciden."
+
+#: codesnug/templates/users/user_profile.html:316
+msgid "Field can not be set."
+msgstr "El campo no se puede establecer."
+
+#: codesnug/templates/users/usergroup_details.html:13
+msgid "User Group:"
+msgstr "Grupo de Usuarios:"
+
+#: codesnug/templates/users/usergroup_details.html:50
+msgid "Added Users"
+msgstr "Usuarios añadidos"
+
+#: codesnug/templates/users/usergroup_details.html:82
+msgid "Asigned Workspaces"
+msgstr "Espacios de Trabajo Asignados"
+
+#: codesnug/templates/users/usergroup_details.html:89
+msgid "You have to add at least one workspace to add it to a group."
+msgstr "Debes tener al menos un Espacio de Trabajo para añadirlo al grupo."
+
+#: codesnug/templates/users/usergroup_details.html:124
+msgid "\"Field can not be set.\""
+msgstr "\"No se puede establecer el campo.\""
+
+#: codesnug/templates/users/usergroup_details.html:146
+msgid "Removing workspace"
+msgstr "Borrando Espacio de Trabajo"
+
+#: codesnug/templates/users/usergroup_details.html:149
+msgid "Are you sure you want to delete"
+msgstr "¿Estás seguro de que quieres borrar"
+
+#: codesnug/templates/users/usergroup_details.html:149
+#: codesnug/templates/users/usergroup_details.html:174
+msgid "from this user group?"
+msgstr "de este grupo?"
+
+#: codesnug/templates/users/usergroup_details.html:171
+msgid "Removing user"
+msgstr "Borrando usuario"
+
+#: codesnug/templates/users/usergroup_details.html:174
+msgid "Are you sure you want to remove"
+msgstr "¿Estás seguro de que quieres borrar"
+
+#: codesnug/templates/users/usergroup_details.html:195
+#: codesnug/templates/users/usergroup_list.html:75
+msgid "Removing User Group"
+msgstr "Borrando Grupo de Usuarios"
+
+#: codesnug/templates/users/usergroup_details.html:198
+#: codesnug/templates/users/usergroup_list.html:78
+msgid "Are you sure you want to remove the group"
+msgstr "¿Estás seguro de que quieres borrar el grupo"
+
+#: codesnug/templates/users/usergroup_form.html:14
+msgid "Add new user group"
+msgstr "Añadir nuevo grupo"
+
+#: codesnug/templates/users/usergroup_form.html:30
+#: codesnug/templates/users/usergroup_update_form.html:30
+msgid "User Group Title"
+msgstr "Título del Grupo de Usuarios"
+
+#: codesnug/templates/users/usergroup_form.html:53
+msgid "Create User Group"
+msgstr "Crear nuevo Grupo de Usuarios"
+
+#: codesnug/templates/users/usergroup_list.html:8
+#: codesnug/templates/users/usergroup_list.html:12
+#: codesnug/templates/users/usergroup_list.html:20
+msgid "Your User Groups"
+msgstr "Tus Grupos de Usuarios"
+
+#: codesnug/templates/users/usergroup_list.html:45
+msgid "User Group name"
+msgstr "Nombre del Grupo de Usuarios"
+
+#: codesnug/templates/users/usergroup_list.html:61
+msgid "Delete usergroup"
+msgstr "Borrar Grupo de Usuarios"
+
+#: codesnug/templates/users/usergroup_update_form.html:14
+#: codesnug/templates/users/usergroup_update_form.html:22
+msgid "Edit User Group"
+msgstr "Editar Grupo de Usuarios"
+
+#: codesnug/users/forms.py:28 registration/forms.py:76
+msgid "I have read and agree to the Terms of Service"
+msgstr "He leído y acepto los Términos del Servicio"
+
+#: codesnug/users/forms.py:29 registration/forms.py:77
+msgid "You must agree to the terms to register"
+msgstr "Debes aceptar los términos para registrarte"
+
+#: codesnug/users/forms.py:35
+msgid "Currently we are in beta phase and you must have an invitation to join."
+msgstr ""
+"Actualmente estamos en fase beta y es necesaria una invitación para "
+"registrarse."
+
+#: codesnug/users/models.py:44
+msgid "username"
+msgstr "nombre de usuario"
+
+#: codesnug/users/models.py:45
+msgid ""
+"Required. 30 characters or fewer. Letters, numbers and @/./+/-/_ characters"
+msgstr ""
+"Este valor solamente puede contener letras, números y los caracteres @/./+/-/"
+"_."
+
+#: codesnug/users/models.py:49
+msgid "Enter a valid username."
+msgstr "Introduce un nombre de usuario válido."
+
+#: codesnug/users/models.py:51
+msgid "first name"
+msgstr "nombre"
+
+#: codesnug/users/models.py:52
+msgid "last name"
+msgstr "apellidos"
+
+#: codesnug/users/models.py:53
+msgid "email address"
+msgstr "dirección de email"
+
+#: codesnug/users/models.py:54
+msgid "staff status"
+msgstr "estado de staff"
+
+#: codesnug/users/models.py:55
+msgid "Designates whether the user can log into this admin site."
+msgstr "Indica si un usuario puede acceder al panel de administración."
+
+#: codesnug/users/models.py:57
+msgid "active"
+msgstr "activo"
+
+#: codesnug/users/models.py:58
+msgid ""
+"Designates whether this user should be treated as active. Unselect this "
+"instead of deleting accounts."
+msgstr ""
+"Indica si un usuario debe ser tratado como activo. Deseleciona esto en vez "
+"de borrar cuentas."
+
+#: codesnug/users/models.py:60
+msgid "date joined"
+msgstr "fecha de registro"
+
+#: codesnug/users/models.py:76 registration/models.py:181
+msgid "user"
+msgstr "usuario"
+
+#: codesnug/users/models.py:77
+msgid "users"
+msgstr "usuarios"
+
+#: codesnug/users/views.py:51
+msgid "Already exists a user group with that name"
+msgstr "Ya existe un grupo de usuarios con ese nombre"
+
+#: codesnug/users/views.py:144
+msgid "Workspace was removed successfully"
+msgstr "El Espacio de Trabajo se ha eliminado correctamente"
+
+#: codesnug/users/views.py:146
+msgid "Workspace can not be removed"
+msgstr "El Espacio de Trabajo no se ha podido eliminar"
+
+#: codesnug/users/views.py:152
+msgid "User was removed successfully"
+msgstr "El usuario se ha eliminado correctamente"
+
+#: codesnug/users/views.py:154
+msgid "User can not be removed"
+msgstr "El usuario no ha podido eliminar"
+
+#: codesnug/users/views.py:190
+msgid "User group deleted successfully"
+msgstr "El usuario se ha borrado correctamente"
+
+#: codesnug/users/views.py:218
+msgid "An user can be added only once to a group"
+msgstr "Un usuario solo se puede añadir una vez a un grupo"
+
+#: codesnug/users/views.py:238
+msgid "You can't add yourself to one your groups"
+msgstr "No puedes añadirte a ti mismo a uno de tus grupos"
+
+#: codesnug/users/views.py:266
+msgid "User does not exist"
+msgstr "Ese usuario no existe"
+
+#: codesnug/users/views.py:277
+msgid "User was added to group successfully"
+msgstr "El usuario se ha añadido correctamente al grupo"
+
+#: registration/admin.py:23
+msgid "Activate users"
+msgstr "Activar usuarios"
+
+#: registration/admin.py:43
+msgid "Re-send activation emails"
+msgstr "Reenviar emails de activación"
+
+#: registration/forms.py:36
+msgid "This value may contain only letters, numbers and @/./+/-/_ characters."
+msgstr ""
+"Este valor solamente puede contener letras, números y los caracteres @/./+/-/"
+"_."
+
+#: registration/forms.py:37
+msgid "E-mail"
+msgstr "Email"
+
+#: registration/forms.py:51
+msgid "A user with that username already exists."
+msgstr "Ya existe un usuario con ese email."
+
+#: registration/forms.py:65
+msgid "The two password fields didn't match."
+msgstr "Los dos campos de contraseña no coinciden."
+
+#: registration/forms.py:93
+msgid ""
+"This email address is already in use. Please supply a different email "
+"address."
+msgstr ""
+"Esta dirección de email ya está en uso. Por favor, introduce una dirección "
+"distinta."
+
+#: registration/forms.py:120
+msgid ""
+"Registration using free email addresses is prohibited. Please supply a "
+"different email address."
+msgstr ""
+"No está permitido registrarse utilizando una dirección de correo grtuita. "
+"Por favor, proporciona una diferente."
+
+#: registration/models.py:182
+msgid "activation key"
+msgstr "clave de activación"
+
+#: registration/models.py:187
+msgid "registration profile"
+msgstr "perfil de registro"
+
+#: registration/models.py:188
+msgid "registration profiles"
+msgstr "perfiles de registro"
+
+#~ msgid ""
+#~ "\n"
+#~ "            <h3>Welcome to Codesnug</h3>\n"
+#~ "            <p>With Codesnug you can store your code snippets, organize "
+#~ "and share them.</p>\n"
+#~ "            <p>More than 30 programming languages are supported.</p>\n"
+#~ "            <p>Your code will be available at any time and can be "
+#~ "downloaded.</p>\n"
+#~ "            "
+#~ msgstr ""
+#~ "\n"
+#~ "            <h3>Bienvenido a Codesnug</h3>\n"
+#~ "            <p>Con Codesnug puedes almacenar tus fragmentos de código, "
+#~ "organizarlos y compartirlos.</p>\n"
+#~ "            <p>Actualmente están soportados más de 30 lenguages de "
+#~ "programación distintos.</p>\n"
+#~ "            <p>Your code will be available at any time and can be "
+#~ "downloaded.</p>\n"
+
+#~ msgid "Feel comfortable, feel your code is at home!"
+#~ msgstr "Siéntete cómodo, siente tu código como en casa"
+
+#~ msgid ""
+#~ "Your code will be fully accessible and you can download it whenever you "
+#~ "want. It is yours."
+#~ msgstr ""
+#~ "Tu código estará totalemente accesible y lo podrás descargar siempre que "
+#~ "quieras. Para algo es tuyo."
+
+#~ msgid "Coming soon"
+#~ msgstr "Próximamente"
+
+#~ msgid "El mensaje ha sido enviado correctamente. ¡Gracias!"
+#~ msgstr "El mensaje ha sido enviado correctamente. ¡Gracias!"
+
+#~ msgid ""
+#~ "\n"
+#~ "                                <h1>Welcome to Codesnug</h1>\n"
+#~ "                                <p>Feel comfortable, feel your code is at "
+#~ "home!</p>\n"
+#~ "                                <p>Codesnug is a service that allows you "
+#~ "to store your code and access it later, whenever you want.</p>\n"
+#~ "                                <p>Code can be organized in Workspaces "
+#~ "and these can be shared with your friends or partners.</p>\n"
+#~ "                                <p>Your code will be fully accessible and "
+#~ "you can download it whenever you want. It is yours.</p>\n"
+#~ "                            "
+#~ msgstr ""
+#~ "\n"
+#~ "                                <h1>Bienvenido a Codesnug Codesnug</h1>\n"
+#~ "                                <p>Siéntete cómodo, siente que tu código "
+#~ "está como en casa</p>\n"
+#~ "                                <p>Codesnug es un servicio que te permite "
+#~ "almacenar código y acceder a él más tarde, siempre que quieras.</p>\n"
+#~ "                                <p>El código puede organizarse en "
+#~ "Espacios de Trabajo y éstos, junto con todo su contenido puede ser "
+#~ "compartido con tus amigos o compañeros.</p>\n"
+#~ "                                <p>Tu código será totalmente accesible y "
+#~ "lo podrás descargar siempre que quieras. Para eso es tuyo.</p>\n"
+
+#~ msgid "from this workspace?"
+#~ msgstr "de este Espacio de Trabajo?"
+
+#~ msgid "?"
+#~ msgstr "?"

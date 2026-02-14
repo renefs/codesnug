@@ -1,0 +1,197 @@
+{% extends "base.html" %}
+{% load staticfiles %}
+{% load i18n %}
+{% load django_bootstrap_breadcrumbs %}
+{% load widget_tweaks %}
+{% block title %}CodeSnug{% endblock %}
+
+{% block meta_description %}
+    {% trans 'Codesnug is a service that allow developers to store their code, organize it and share it with their partners.' %}
+{% endblock %}
+
+{% block header %}
+    {{ form.media }}
+    <link href="{% static 'css/datepicker.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+    <div class="col-md-12">
+
+        <div class="page-header">
+            <h1><i class="custom-icon-soccer"></i> Codesnug <small>{% trans 'Feel your code is at home' %}</small></h1>
+        </div>
+        {% render_breadcrumbs "breadcrumbs.html" %}
+
+        {% include "messages.html" %}
+
+        <div class="row">
+            {% if not user.is_authenticated %}
+
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="jumbotron">
+                                <div class="jumbotron-contents">
+                                    <h2>{% trans 'About Codesnug' %}</h2>
+                                    <p>{% trans '<strong>Welcome to Codesnug</strong>. Codesnug is a Final Masters Degree Project of the Masters Degree in Web Engineering at the University of Oviedo, developed by <a href="http://renefernandez.com" title="René Fernández">René Fernández</a>' %} © 2014.</p>
+                                    <p>{% trans 'Made from a developer for developers. Hope you enjoy It and find It useful.' %}</p>
+                                    <p>{% trans 'If you find any bug you can report it by using the' %} <a href="{% url 'contact_us' %}" class="navbar-bug" title="{% trans 'Contact form' %}">{% trans 'contact form' %}</a>.</p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="thumbnail">
+                            <img class="img-rounded" src="{% static 'images/store.png' %}">
+                            <div class="caption text-center">
+                                <h3>{% trans 'Store your code' %}</h3>
+                                {% trans '<p>Codesnug allows you to store your code and access it later, whenever you want.</p>' %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="thumbnail">
+                            <img class="img-rounded" src="{% static 'images/organize.png' %}">
+                            <div class="caption text-center">
+                                <h3>{% trans 'Organize your code' %}</h3>
+                                {% trans '<p>Code can be organized in Workspaces and classified by Tags.</p>' %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="thumbnail">
+                            <img class="img-rounded" src="{% static 'images/share.png' %}">
+                            <div class="caption text-center">
+                                <h3>{% trans 'Share your code' %}</h3>
+                                {% trans '<p>Share your code with your friends and partners and manage their access.</p>' %}
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+                    <div class="panel">
+                        <div class="panel-body">
+                            <h3>{% trans 'Register an account' %}</h3>
+                            <form method="post" action=".">
+                                {% csrf_token %}
+                                <div class="form-group {% if form.verify.errors %} has-error {% endif %}">
+                                    <label for="id_verify" class="control-label required">{% trans "Beta Code" %}</label>
+                                    {{ form.verify|add_class:'form-control' }}
+                                    {% if form.verify.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.verify.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+                                <div class="form-group {% if form.username.errors %} has-error {% endif %}">
+                                    <label for="id_username" class="control-label required">{% trans "Username" %}</label>
+                                    {{ form.username|add_class:'form-control' }}
+                                    {% if form.username.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.username.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+
+                                <div class="form-group {% if form.email.errors %} has-error {% endif %}">
+                                    <label for="id_email" class="control-label required">{% trans "Email" %}</label>
+                                    {{ form.email|add_class:'form-control' }}
+                                    {% if form.email.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.email.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+
+                                <div class="form-group {% if form.password1.errors %} has-error {% endif %}">
+                                    <label for="id_password1" class="control-label required">{% trans "Pasword" %}</label>
+                                    {{ form.password1|add_class:'form-control' }}
+                                    {% if form.password1.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.password1.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+
+                                <div class="form-group {% if form.password2.errors %} has-error {% endif %}">
+                                    <label for="id_password2" class="control-label required">{% trans "Password (again)" %}</label>
+                                    {{ form.password2|add_class:'form-control' }}
+                                    {% if form.password2.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.password2.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+
+                                <div class="form-group {% if form.date_of_birth.errors %} has-error {% endif %}">
+                                    <label for="id_date_of_birth" class="control-label required">{% trans "Date of Birth" %}</label>
+                                    {{ form.date_of_birth|attr:"data-date-format:dd/mm/yyyy"|add_class:'form-control' }}
+                                    <p class="help-block">{% trans 'Format: dd/mm/YYYY.' %}</p>
+                                    {% if form.date_of_birth.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.date_of_birth.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+
+                                <div class="checkbox {% if form.tos.errors %} has-error {% endif %}">
+                                    <div class="icheckbox_flat" style="position: relative;">
+                                        {{ form.tos }}<ins class="iCheck-helper"></ins>
+                                    </div>
+                                    <label for="id_tos" class="required"> {% trans 'I accept the' %} <a href="{% url 'terms_conditions' %}" title="{% trans 'Terms & Conditions' %}" target="_blank">{% trans 'Terms & Conditions' %}</a> {% trans 'of this site.' %}</label>
+                                    {% if form.tos.errors %}
+                                        <ul class="help-block">
+                                            {% for error in form.tos.errors %}
+                                                <li>{{ error|escape }}</li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit" class="btn btn-primary">{% trans 'Register' %}</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            {% endif %}
+        </div>
+
+    </div>
+{% endblock %}
+
+{% block footer %}
+
+    <script src="{% static 'bootflat/js/icheck.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap-datepicker.js' %}"></script>
+    <script type="text/javascript">
+        $(function() {
+            $('.checkbox input').iCheck({
+                checkboxClass: 'icheckbox_flat',
+                increaseArea: '20%'
+            });
+
+            $('#id_date_of_birth').datepicker();
+
+        });
+    </script>
+{% endblock %}

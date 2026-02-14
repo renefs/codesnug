@@ -1,0 +1,15 @@
+{% load i18n %}
+
+{% trans "Thank you for your registration at" %} {{ site.name }}
+
+{% trans "To activate  your account you must follow the following link" %}:
+
+https://{{ site.domain }}{% url 'registration_activate' activation_key %}
+
+{% trans "If link doens't work, you can copy and paste it into the address bar of your web browser" %}:
+
+{% blocktrans %}Link will be available for {{ expiration_days }} days.{% endblocktrans %}
+
+{% trans "Kind regards." %}
+
+{% trans "The Codesnug team." %}

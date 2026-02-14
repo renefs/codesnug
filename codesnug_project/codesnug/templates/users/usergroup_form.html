@@ -1,0 +1,70 @@
+{% extends "users/usergroup_list.html" %}
+{% load i18n %}
+{% load staticfiles %}
+{% load django_bootstrap_breadcrumbs %}
+{% load custom_filters %}
+{% load widget_tweaks %}
+{% block breadcrumbs %}
+    {{ block.super }}
+    {% breadcrumb_for usergroup_add %}
+        <i class="glyphicon glyphicon-plus"></i> {% trans "Add New" %}
+    {% endbreadcrumb_for %}
+{% endblock %}
+
+{% block title %}Codesnug | {% trans 'Add new user group' %}{% endblock %}
+
+{% block content %}
+    {% include 'left_sidebar.html' %}
+
+    <div id="main-column" class="col-md-9">
+
+        <div class="page-header">
+            <h2>{% trans 'Add User Group' %}</h2>
+        </div>
+        {% render_breadcrumbs "breadcrumbs.html" %}
+
+        {% include "messages.html" %}
+
+        <form action="" method="post">{% csrf_token %}
+            <div class="form-group {% if form.title.errors %} has-error {% endif %}">
+                <label for="id_title" class="control-label">{% trans "User Group Title" %}</label>
+                {{ form.title|addcss:'form-control' }}
+                {% if form.title.errors %}
+                    <ul class="help-block">
+                        {% for error in form.title.errors %}
+                            <li>{{ error|escape }}</li>
+                        {% endfor %}
+                    </ul>
+                {% endif %}
+            </div>
+            <div class="form-group {% if form.description.errors %} has-error {% endif %}" id="description-group">
+                <label for="id_description" class="control-label">{% trans "Description" %}</label>
+                {{ form.description|attr:"rows:3"|addcss:'form-control' }}
+                {% if form.description.errors %}
+                    <ul class="help-block">
+                        {% for error in form.description.errors %}
+                            <li>{{ error|escape }}</li>
+                        {% endfor %}
+                    </ul>
+                {% endif %}
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary">{% trans 'Create User Group'%}</button>
+            </div>
+        </form>
+
+    </div>
+{% endblock %}
+
+{% block footer %}
+    <script src="{% static 'bootflat/js/icheck.min.js' %}"></script>
+    <script type="text/javascript">
+        $(function() {
+            $('.checkbox input').iCheck({
+                checkboxClass: 'icheckbox_flat',
+                increaseArea: '20%'
+            });
+        });
+    </script>
+{% endblock %}
